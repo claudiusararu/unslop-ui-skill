@@ -1,6 +1,9 @@
-# no-ai-slop
+# unslop-ui
 
 **Stop your AI from building generic, AI-looking UI.**
+
+A drop-in design skill (and ruleset) for AI coding tools - Claude Code, Cursor,
+Windsurf, v0, Lovable, Bolt.
 
 Cursor, Claude Code, v0, Lovable, and Bolt all reach for the same defaults, and the
 result is instantly recognizable: Inter everywhere, a purple-to-blue gradient, a cream
