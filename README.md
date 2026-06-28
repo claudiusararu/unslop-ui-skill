@@ -1,4 +1,4 @@
-# unslop-ui
+# unslop-ui-skill
 
 **Stop your AI from building generic, AI-looking UI.**
 
